@@ -1,0 +1,31 @@
+# Sejarah Situs Web Personal VincentAndriK
+
+- Bahasa : Indonesia
+- Versi : 2020.1.2.0
+- Situs Web : [VincentAndriK Personal Web](https://www.vincentandrik.id/)
+
+## Sejarah
+
+**Versi 2020.1.0.0 - 17 Juni 2020**
+- Rilis Awal
+- Situs Utama
+- Situs Penanggalan Online
+
+**Versi 2020.1.0.1 - 19 Juni 2020**
+- Rilis Situs Blog
+- Perbaikan Tampilan Penanggalan Online
+
+**Versi 2020.1.1.0 - 23 Juni 2020**
+- Perbaikan Situs Utama
+- Perbaikan bug dan tampilan di Situs Penanggalan Online
+- Rilis Situs Pengembangan
+
+**Versi 2020.1.1.1 - 26 Juni 2020**
+- Rilis _Mini Project_ : _Number Counter, Color Generator (+ Hex Code), Clock (Analog and Digital)_
+
+**Versi 2020.1.1.2 - 5 Juli 2020**
+- Rilis _Mini Project_ : _Number Generator_
+
+**Versi 2020.1.2.0 - 16 Juli 2020**
+- Rilis Notepad Online
+- Perbaikan Tampilan Situs Web
